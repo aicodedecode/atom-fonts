@@ -135,7 +135,7 @@ footer a{color:var(--muted)}footer a:hover{color:var(--accent)}
   <div class="poster">
     <div>
       <label style="display:block;font-size:11px;color:var(--dim);margin:0 0 4px">Title</label>
-      <input type="text" id="ptitle" value="DESIGN IS\nTHE SILENT\nAMBASSADOR" style="width:100%;margin-bottom:12px">
+      <input type="text" id="ptitle" value="DESIGN IS THE SILENT AMBASSADOR" style="width:100%;margin-bottom:12px">
       <label style="display:block;font-size:11px;color:var(--dim);margin:0 0 4px">Subtitle</label>
       <input type="text" id="psub" value="A typography poster, made in the browser" style="width:100%;margin-bottom:12px">
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
@@ -272,7 +272,6 @@ function wrapText(t,maxW,size){
   return lines;
 }
 function drawPoster(){
-  var dims=pfontEl.value&&psizeEl.value;
   var wh=document.getElementById('psize').value.split('×').map(function(x){return +x.trim()});
   var W=wh[0],H=wh[1];pc.width=W;pc.height=H;
   var bg=document.getElementById('pbg').value,fg=document.getElementById('pfg').value;
@@ -294,7 +293,6 @@ function drawPoster(){
   if(sub){
     ctx.font='400 '+Math.round(W*.028)+'px Inter, sans-serif';
     ctx.globalAlpha=.75;
-    var sw=ctx.measureText(sub).width;
     ctx.fillText(sub,pad,Math.min(y+size*.55,H-pad*1.2));
     ctx.globalAlpha=1;
   }
