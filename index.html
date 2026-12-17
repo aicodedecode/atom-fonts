@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATom Fonts — free Google Fonts workbench</title>
+<meta name="description" content="Explore Google Fonts with live specimens, build headline and body pairings, and design typographic posters you export as PNG. Free, in your browser, no accounts.">
+<meta property="og:title" content="ATom Fonts — find the type, ship the design">
+<meta property="og:description" content="Google Fonts explorer, curated pairings, poster designer, ready CSS. Free, no accounts, no tracking.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0b0e'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='12' fill='%23e6b450' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0b0e;--panel:rgba(255,255,255,.03);--panel2:rgba(255,255,255,.06);--line:rgba(255,255,255,.09);--line2:rgba(230,180,80,.35);--text:#ece9e2;--muted:#9b968b;--dim:#6d6960;--accent:#e6b450;--accent-soft:rgba(230,180,80,.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(18px,3vw,40px)}
+header{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:13px 0;background:rgba(10,11,14,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px}
+.mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:var(--panel2);border:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent)}
+.pow{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--dim);letter-spacing:.5px}
+.hero{padding:44px 0 10px}
+h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(28px,3.6vw,42px);letter-spacing:-.02em;font-weight:700;line-height:1.1}
+h1 i{font-style:italic;color:var(--accent);font-weight:500}
+.hero p{color:var(--muted);max-width:680px;margin-top:8px;font-size:14.5px}
+.tabs{display:flex;gap:8px;margin:26px 0 0;flex-wrap:wrap}
+.tabs button{padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font:inherit;font-size:13.5px;cursor:pointer;transition:.2s}
+.tabs button:hover{color:var(--text);border-color:var(--line2)}
+.tabs button.on{background:var(--accent);color:#161206;border-color:var(--accent);font-weight:600}
+.panel{display:none;padding:26px 0 70px}
+.panel.on{display:block}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+input,textarea,select{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--text);font:inherit;font-size:13.5px;outline:none;transition:border-color .2s}
+input:focus,textarea:focus,select:focus{border-color:var(--line2)}
+input[type=text]{width:280px}
+input[type=range]{width:150px;accent-color:var(--accent);padding:0}
+input[type=color]{width:44px;height:40px;padding:3px;cursor:pointer}
+.chip{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font-size:12.5px;cursor:pointer;transition:.2s}
+.chip:hover{color:var(--text);border-color:var(--line2)}
+.chip.on{background:var(--accent);color:#161206;border-color:var(--accent);font-weight:600}
+.count{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--dim);margin-left:auto}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.fcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;transition:border-color .2s,background .2s}
+.fcard:hover{border-color:rgba(230,180,80,.28);background:var(--panel2)}
+.fhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.fname{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:.4px}
+.fmeta{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--dim)}
+.fsample{color:var(--text);font-size:30px;line-height:1.25;min-height:76px;overflow:hidden;word-break:break-word}
+.fact{display:flex;gap:10px;margin-top:12px;align-items:center}
+.fact button{background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--muted);font:inherit;font-size:11px;padding:5px 11px;cursor:pointer;transition:.2s}
+.fact button:hover{color:var(--text);border-color:var(--line2)}
+.star{background:none;border:0;font-size:15px;cursor:pointer;color:var(--dim);transition:.2s;padding:2px 6px}
+.star.on{color:var(--accent)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:16px}
+.pcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.pcard .hp{font-weight:700;letter-spacing:-.01em;font-size:26px;line-height:1.2;margin-bottom:10px}
+.pcard .bp{color:var(--muted);font-size:14.5px}
+.pname{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--dim);margin-top:14px}
+.pact{margin-top:10px}
+.lab{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:16px}
+.lab label{display:block;font-size:11px;color:var(--dim);margin:12px 0 4px;letter-spacing:.4px}
+.lab select{width:100%}
+.labprev{margin-top:16px;border-top:1px solid var(--line);padding-top:16px}
+.labprev .hp{font-weight:700;font-size:34px;line-height:1.15;letter-spacing:-.01em}
+.labprev .bp{color:var(--muted);font-size:15px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:11px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;transition:.2s;border:0}
+.btn.p{background:var(--accent);color:#161206}
+.btn.p:hover{transform:translateY(-1px)}
+.btn.g{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+.btn.g:hover{border-color:var(--line2)}
+.poster{display:grid;grid-template-columns:minmax(340px,420px) 1fr;gap:26px;align-items:start}
+@media(max-width:960px){.poster{grid-template-columns:1fr}}
+.canvasbox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+#pc{width:100%;height:auto;display:block;border-radius:8px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--accent);color:#161206;padding:10px 20px;border-radius:12px;font-size:13px;font-weight:600;opacity:0;transition:.3s;z-index:60;pointer-events:none}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+footer{border-top:1px solid var(--line);padding:24px 0 46px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--dim)}
+footer a{color:var(--muted)}footer a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><span class="mark">AF</span><span>ATom Fonts</span></div>
+  <span class="pow">powered by profitai.in</span>
+</header>
+
+<div class="hero">
+  <h1>Find the type.<br><i>Ship the design.</i></h1>
+  <p>Every Google Font worth knowing, live specimens at any size, pairings that already work, and a poster designer. Everything stays in this tab.</p>
+</div>
+
+<div class="tabs" id="tabs">
+  <button class="on" data-t="browse">Fonts</button>
+  <button data-t="pairs">Pairings</button>
+  <button data-t="poster">Poster</button>
+</div>
+
+<div class="panel on" id="p-browse">
+  <div class="bar">
+    <input type="text" id="q" placeholder="Search fonts…">
+    <span class="chip on" data-c="all">All</span>
+    <span class="chip" data-c="display">Display</span>
+    <span class="chip" data-c="serif">Serif</span>
+    <span class="chip" data-c="sans">Sans</span>
+    <span class="chip" data-c="mono">Mono</span>
+    <span class="chip" data-c="script">Script</span>
+    <span class="chip" data-c="fav">★ Starred</span>
+    <span class="count" id="fcount"></span>
+  </div>
+  <div class="bar">
+    <input type="text" id="sample" value="Pack my box with five dozen liquor jugs." style="flex:1;min-width:240px">
+    <input type="range" id="fsz" min="18" max="72" value="30">
+  </div>
+  <div class="fgrid" id="fgrid"></div>
+</div>
+
+<div class="panel" id="p-pairs">
+  <div class="pgrid" id="pairs"></div>
+  <div class="lab">
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:var(--accent);margin-bottom:4px">Pairing lab</h3>
+    <p style="color:var(--dim);font-size:12.5px">Pick any two fonts and see them together. A display or serif face carries the headline; a quiet sans or serif carries the body.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <div><label>Headline font</label><select id="lh"></select></div>
+      <div><label>Body font</label><select id="lb"></select></div>
+    </div>
+    <div class="labprev"><div class="hp" id="labh"></div><div class="bp" id="labb"></div></div>
+    <div style="margin-top:16px"><button class="btn g" id="labcopy">Copy CSS for both</button></div>
+  </div>
+</div>
+
+<div class="panel" id="p-poster">
+  <div class="poster">
+    <div>
+      <label style="display:block;font-size:11px;color:var(--dim);margin:0 0 4px">Title</label>
+      <input type="text" id="ptitle" value="DESIGN IS\nTHE SILENT\nAMBASSADOR" style="width:100%;margin-bottom:12px">
+      <label style="display:block;font-size:11px;color:var(--dim);margin:0 0 4px">Subtitle</label>
+      <input type="text" id="psub" value="A typography poster, made in the browser" style="width:100%;margin-bottom:12px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
+        <div><label style="display:block;font-size:11px;color:var(--dim);margin:0 0 4px">Font</label><select id="pfont"></select></div>
+        <div><label style="display:block;font-size:11px;color:var(--dim);margin:0 0 4px">Size</label><select id="psize"><option>1080 × 1350</option><option>1080 × 1080</option><option>1200 × 630</option></select></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px">
+        <div><label style="display:block;font-size:11px;color:var(--dim);margin:0 0 4px">Background</label><input type="color" id="pbg" value="#0d0f12"></div>
+        <div><label style="display:block;font-size:11px;color:var(--dim);margin:0 0 4px">Text</label><input type="color" id="pfg" value="#e6b450"></div>
+      </div>
+      <button class="btn p" id="pdown">Download PNG</button>
+    </div>
+    <div class="canvasbox"><canvas id="pc"></canvas></div>
+  </div>
+</div>
+
+<footer>
+  <span>Free forever. Everything stays in your browser.</span>
+  <span>Part of <a href="https://aicodedecode.github.io/portfolio/" target="_blank" rel="noopener">ATom Tools</a> · powered by profitai.in</span>
+</footer>
+</div>
+<div class="toast" id="toast">Copied to clipboard</div>
+
+<script>
+var F=[
+['Abril Fatface','display'],['Alfa Slab One','display'],['Anton','display'],['Archivo Black','display'],['Bebas Neue','display'],['Black Ops One','display'],['Bowlby One SC','display'],['Bungee','display'],['Changa One','display'],['Chewy','display'],['Cinzel Decorative','display'],['Concert One','display'],['Fredoka','display'],['Monoton','display'],['Oswald','display'],['Righteous','display'],['Rubik Mono One','display'],['Staatliches','display'],['Syne','display'],['Titan One','display'],['Unbounded','display'],
+['Alice','serif'],['Alegreya','serif'],['Arvo','serif'],['Baskervville','serif'],['Besley','serif'],['Bitter','serif'],['Bodoni Moda','serif'],['Cardo','serif'],['Castoro','serif'],['Cinzel','serif'],['Cormorant Garamond','serif'],['Crimson Pro','serif'],['Domine','serif'],['EB Garamond','serif'],['Faustina','serif'],['Frank Ruhl Libre','serif'],['Fraunces','serif'],['Gelasio','serif'],['Libre Baskerville','serif'],['Literata','serif'],['Lora','serif'],['Marcellus','serif'],['Merriweather','serif'],['Newsreader','serif'],['Old Standard TT','serif'],['Petrona','serif'],['Playfair Display','serif'],['Prata','serif'],['PT Serif','serif'],['Roboto Slab','serif'],['Source Serif 4','serif'],['Spectral','serif'],['Vollkorn','serif'],['Zilla Slab','serif'],
+['Archivo','sans'],['Asap','sans'],['Assistant','sans'],['Baloo 2','sans'],['Barlow','sans'],['Cabin','sans'],['Catamaran','sans'],['Chivo','sans'],['Comfortaa','sans'],['Commissioner','sans'],['DM Sans','sans'],['Epilogue','sans'],['Exo 2','sans'],['Figtree','sans'],['Fira Sans','sans'],['Heebo','sans'],['IBM Plex Sans','sans'],['Inter','sans'],['Jost','sans'],['Josefin Sans','sans'],['Karla','sans'],['Lato','sans'],['Libre Franklin','sans'],['Manrope','sans'],['Montserrat','sans'],['Mulish','sans'],['Noto Sans','sans'],['Nunito','sans'],['Onest','sans'],['Open Sans','sans'],['Outfit','sans'],['Overpass','sans'],['Plus Jakarta Sans','sans'],['Poppins','sans'],['Public Sans','sans'],['Questrial','sans'],['Quicksand','sans'],['Raleway','sans'],['Red Hat Display','sans'],['Roboto','sans'],['Rubik','sans'],['Sora','sans'],['Space Grotesk','sans'],['Source Sans 3','sans'],['Titillium Web','sans'],['Urbanist','sans'],['Varela Round','sans'],['Work Sans','sans'],
+['Anonymous Pro','mono'],['Azeret Mono','mono'],['Courier Prime','mono'],['Cutive Mono','mono'],['DM Mono','mono'],['Fira Code','mono'],['IBM Plex Mono','mono'],['Inconsolata','mono'],['JetBrains Mono','mono'],['Martian Mono','mono'],['Overpass Mono','mono'],['PT Mono','mono'],['Red Hat Mono','mono'],['Roboto Mono','mono'],['Source Code Pro','mono'],['Space Mono','mono'],['Spline Sans Mono','mono'],['Ubuntu Mono','mono'],
+['Amatic SC','script'],['Caveat','script'],['Comic Neue','script'],['Courgette','script'],['Dancing Script','script'],['Gloria Hallelujah','script'],['Great Vibes','script'],['Handlee','script'],['Indie Flower','script'],['Kalam','script'],['Kaushan Script','script'],['Lobster','script'],['Nanum Pen Script','script'],['Pacifico','script'],['Patrick Hand','script'],['Permanent Marker','script'],['Reenie Beanie','script'],['Rock Salt','script'],['Sacramento','script'],['Satisfy','script'],['Shadows Into Light','script'],['Yellowtail','script']
+];
+var PAIRS=[
+['Playfair Display','Inter'],['Space Grotesk','Inter'],['Fraunces','Work Sans'],['DM Serif Display','DM Sans'],['Bebas Neue','Roboto'],['Syne','Manrope'],['Cinzel','Lato'],['Abril Fatface','Source Sans 3'],['Archivo Black','Open Sans'],['Lora','Karla'],['Montserrat','Merriweather'],['Oswald','Nunito'],['Bitter','Public Sans'],['Zilla Slab','IBM Plex Sans']
+];
+var LOADED={},FAVS=[];
+try{FAVS=JSON.parse(localStorage.getItem('atom_fonts_favs')||'[]')}catch(e){}
+function saveFavs(){try{localStorage.setItem('atom_fonts_favs',JSON.stringify(FAVS))}catch(e){}}
+function loadFont(f){
+  if(LOADED[f])return;LOADED[f]=1;
+  var l=document.createElement('link');l.rel='stylesheet';
+  l.href='https://fonts.googleapis.com/css2?family='+f.replace(/ /g,'+')+'&display=swap';
+  document.head.appendChild(l);
+}
+var cssFor=function(f){return "@import url('https://fonts.googleapis.com/css2?family="+f.replace(/ /g,'+')+"&display=swap');"};
+var cssFor2=function(a,b){return "@import url('https://fonts.googleapis.com/css2?family="+a.replace(/ /g,'+')+"&family="+b.replace(/ /g,'+')+"&display=swap');"};
+
+var toastT;function toast(){var el=document.getElementById('toast');el.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){el.classList.remove('show')},1400)}
+function copy(t){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(toast,toast)}else toast()}
+
+var cat='all',q='';
+document.getElementById('q').addEventListener('input',function(e){q=e.target.value.toLowerCase().trim();render()});
+document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
+  cat=c.dataset.c;
+  document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===c)});
+  render();
+})});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;io.unobserve(e.target);
+  loadFont(e.target.dataset.family);
+  e.target.querySelector('.fmeta').textContent=e.target.dataset.family+' · loaded';
+})},{rootMargin:'400px'});
+
+var sampleEl=document.getElementById('sample'),fszEl=document.getElementById('fsz');
+sampleEl.addEventListener('input',render);fszEl.addEventListener('input',render);
+
+function render(){
+  var size=+fszEl.value,sample=sampleEl.value||'Aa';
+  var list=F.filter(function(f){
+    if(cat==='fav'&&FAVS.indexOf(f[0])<0)return false;
+    if(cat!=='all'&&cat!=='fav'&&f[1]!==cat)return false;
+    if(q&&f[0].toLowerCase().indexOf(q)<0)return false;
+    return true;
+  });
+  document.getElementById('fcount').textContent=list.length+' of '+F.length+' fonts';
+  var g=document.getElementById('fgrid');g.innerHTML='';
+  list.forEach(function(f){
+    var d=document.createElement('div');d.className='fcard';d.dataset.family=f[0];
+    var isFav=FAVS.indexOf(f[0])>=0;
+    d.innerHTML='<div class="fhead"><span class="fname">'+f[0]+'</span><button class="star'+(isFav?' on':'')+'" title="Star">'+(isFav?'★':'☆')+'</button></div>'
+      +'<div class="fsample" style="font-family:\''+f[0]+'\';font-size:'+size+'px">'+sample.replace(/</g,'&lt;')+'</div>'
+      +'<div class="fmeta">'+f[0]+' · '+f[1]+'</div>'
+      +'<div class="fact"><button data-css="1">Copy CSS</button></div>';
+    d.querySelector('.star').addEventListener('click',function(){
+      var i=FAVS.indexOf(f[0]);
+      if(i>=0)FAVS.splice(i,1);else FAVS.push(f[0]);
+      this.textContent=FAVS.indexOf(f[0])>=0?'★':'☆';this.classList.toggle('on');saveFavs();
+    });
+    d.querySelector('[data-css]').addEventListener('click',function(){copy(cssFor(f[0]))});
+    g.appendChild(d);io.observe(d);
+  });
+}
+
+var pairsEl=document.getElementById('pairs');
+PAIRS.forEach(function(p){
+  var d=document.createElement('div');d.className='pcard';
+  d.innerHTML='<div class="hp" style="font-family:\''+p[0]+'\'">Design is intelligence made visible</div>'
+    +'<div class="bp" style="font-family:\''+p[1]+'\'">The headline sets the tone and stops the scroll; the body carries the reader the rest of the way. Load both fonts, keep the sizes honest, and let the contrast do the work.</div>'
+    +'<div class="pname">'+p[0]+' + '+p[1]+'</div>'
+    +'<div class="pact"><button class="btn g" data-paircss="'+p[0]+'|'+p[1]+'">Copy CSS for both</button></div>';
+  d.querySelector('[data-paircss]').addEventListener('click',function(){copy(cssFor2(p[0],p[1]))});
+  pairsEl.appendChild(d);
+  loadFont(p[0]);loadFont(p[1]);
+});
+
+var lhEl=document.getElementById('lh'),lbEl=document.getElementById('lb');
+F.forEach(function(f){var o=document.createElement('option');o.value=f[0];o.textContent=f[0]+' ('+f[1]+')';lhEl.appendChild(o);lbEl.appendChild(o.cloneNode(true))});
+lhEl.value='Playfair Display';lbEl.value='Inter';
+function labRender(){
+  loadFont(lhEl.value);loadFont(lbEl.value);
+  var h=document.getElementById('labh'),b=document.getElementById('labb');
+  h.style.fontFamily="'"+lhEl.value+"'";b.style.fontFamily="'"+lbEl.value+"'";
+  h.textContent='Design is intelligence made visible';
+  b.textContent='Type carries tone before a single word is read. Pair a voice with a workhorse and both do their job.';
+}
+lhEl.addEventListener('change',labRender);lbEl.addEventListener('change',labRender);labRender();
+document.getElementById('labcopy').addEventListener('click',function(){copy(cssFor2(lhEl.value,lbEl.value))});
+
+var pc=document.getElementById('pc'),ctx=pc.getContext('2d');
+var pfontEl=document.getElementById('pfont');
+F.forEach(function(f){var o=document.createElement('option');o.value=f[0];o.textContent=f[0];pfontEl.appendChild(o)});
+pfontEl.value='Space Grotesk';
+['ptitle','psub','pfont','psize','pbg','pfg'].forEach(function(id){document.getElementById(id).addEventListener('input',drawPoster)});
+
+function wrapText(t,maxW,size){
+  ctx.font='700 '+size+'px "'+pfontEl.value+'"';
+  var lines=[];
+  t.split('\n').forEach(function(seg){
+    var words=seg.split(' '),cur='';
+    words.forEach(function(w){var test=cur?cur+' '+w:w;
+      if(ctx.measureText(test).width>maxW&&cur){lines.push(cur);cur=w}else cur=test});
+    if(cur)lines.push(cur);
+  });
+  return lines;
+}
+function drawPoster(){
+  var dims=pfontEl.value&&psizeEl.value;
+  var wh=document.getElementById('psize').value.split('×').map(function(x){return +x.trim()});
+  var W=wh[0],H=wh[1];pc.width=W;pc.height=H;
+  var bg=document.getElementById('pbg').value,fg=document.getElementById('pfg').value;
+  ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+  var title=document.getElementById('ptitle').value||'Title';
+  var sub=document.getElementById('psub').value;
+  var pad=Math.round(W*.09),maxW=W-pad*2;
+  loadFont(pfontEl.value);
+  var size=Math.round(W/7),lines;
+  for(;;){lines=wrapText(title,maxW,size);if(lines.length*size*1.08<H*.72||size<24)break;size-=6}
+  var lh=size*1.08;
+  var blockH=lines.length*lh+(sub?size*.8:0);
+  var y=Math.max(pad*2,(H-blockH)/2)+size*.86;
+  ctx.textBaseline='alphabetic';
+  ctx.fillStyle=fg;
+  ctx.fillRect(pad,Math.max(pad*2,(H-blockH)/2),W*.14,Math.max(4,Math.round(H*.006)));
+  ctx.font='700 '+size+'px "'+pfontEl.value+'"';
+  lines.forEach(function(l){ctx.fillText(l,pad,y);y+=lh});
+  if(sub){
+    ctx.font='400 '+Math.round(W*.028)+'px Inter, sans-serif';
+    ctx.globalAlpha=.75;
+    var sw=ctx.measureText(sub).width;
+    ctx.fillText(sub,pad,Math.min(y+size*.55,H-pad*1.2));
+    ctx.globalAlpha=1;
+  }
+  ctx.font='500 '+Math.round(W*.018)+'px "JetBrains Mono", monospace';
+  ctx.globalAlpha=.45;
+  ctx.fillText('made with ATom Fonts',pad,H-pad*.9);
+  ctx.globalAlpha=1;
+}
+var psizeEl=document.getElementById('psize');
+document.getElementById('pdown').addEventListener('click',function(){
+  drawPoster();
+  pc.toBlob(function(b){
+    var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='atom-poster.png';a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href)},3000);
+  },'image/png');
+});
+
+document.getElementById('tabs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#tabs button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+  ['browse','pairs','poster'].forEach(function(t){document.getElementById('p-'+t).classList.toggle('on',t===b.dataset.t)});
+  if(b.dataset.t==='poster')setTimeout(drawPoster,60);
+});
+
+render();setTimeout(drawPoster,300);
+</script>
+
+</body>
+</html>
